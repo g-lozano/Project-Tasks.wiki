@@ -5,6 +5,6 @@ Project-Tasks is an android and iOS application developed using the Ionic framew
 The project is an extended version of Ionic's demo project found on <https://ionicframework.com/docs/guide/building.html>.
 
 ##Added options and functionality
-* Delete tasks
-* Delete projects
-* Edit task entry
+* Delete tasks (press and hold)
+* Delete projects (press and hold)
+* Edit task entry (double tap)
